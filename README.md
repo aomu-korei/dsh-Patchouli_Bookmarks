@@ -17,8 +17,8 @@
 
 ## 兼容性
 
-- 在 **DSH Desktop 0.3.0-rc.4**（Windows）上开发并测试。
-- `package.json` 声明 `engines.dsh: "^0.3.0-rc.4"`，因此仅会在 0.3.x 系列加载。
+- 在 **DSH Desktop 0.4.0-rc.1**（Windows）上开发并测试。
+- `package.json` 声明 `engines.dsh: "^0.4.0-rc.1"`，因此仅会在 0.4.x 系列加载。
 - 无第三方依赖、无构建步骤、无 Host 端代码或 HTTP 路由。
 
 ## 安装
@@ -67,7 +67,7 @@ dsh plugin --profile desktop add github:aomu-korei/dsh-Patchouli_Bookmarks
 - 目前仅适配深色界面样式，浅色主题的配色还在计划中。
 - 只支持对话正文中的文字（输入框、文件预览等区域不参与收纳）。
 - 界面文案目前只有中文。
-- 插件依赖 DSH 0.3 的会话 DOM 结构与公开客户端服务（会话切换、历史加载）；升级到 DSH 0.4 前需要重新适配。
+- 插件依赖 DSH 0.4 的会话 DOM 结构与公开客户端服务（会话切换、历史加载）；升级到 DSH 0.5 前需要重新适配。
 - 右键放弃暂不支持撤销。
 - 非常长的历史在首次跳转时可能需要向上加载页面；如果原消息已被编辑或删除，可能找不到原位置。
 
@@ -106,7 +106,7 @@ node --check client.js    # 语法检查
 
 ## English
 
-**Patchouli Bookmarks** is a client-only floating bookmark shelf for DeepSeek Harness (DSH). Select text in a conversation, click the pill next to the floating ball to save its position, open the ball to browse bookmarks grouped by conversation, and click an item to jump back and highlight the saved passage (including multi-row selections). Drag the ball anywhere or dock it to a screen edge; right-click an item to remove it. Data and ball position stay in `localStorage`; the plugin makes no network requests and has no host-side routes. Tested on DSH Desktop 0.3.0-rc.4 (Windows); declared compatible with `^0.3.0-rc.4`. The in-app UI is currently Chinese-only.
+**Patchouli Bookmarks** is a client-only floating bookmark shelf for DeepSeek Harness (DSH). Select text in a conversation, click the pill next to the floating ball to save its position, open the ball to browse bookmarks grouped by conversation, and click an item to jump back and highlight the saved passage (including multi-row selections). Drag the ball anywhere or dock it to a screen edge; right-click an item to remove it. Data and ball position stay in `localStorage`; the plugin makes no network requests and has no host-side routes. Tested on DSH Desktop 0.4.0-rc.1 (Windows); declared compatible with `^0.4.0-rc.1`. The in-app UI is currently Chinese-only.
 
 ## License
 
