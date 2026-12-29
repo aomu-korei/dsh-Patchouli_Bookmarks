@@ -1,0 +1,55 @@
+{
+  "name": "dsh-float-shelf",
+  "version": "0.1.0",
+  "description": "帕秋莉书签（悬浮收纳球）：选中对话文字收纳位置，点击悬浮球按对话分组浏览收藏，一键跳回原文并高亮。",
+  "license": "MIT",
+  "author": "aomu-korei",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aomu-korei/dsh-Patchouli_Bookmarks.git"
+  },
+  "homepage": "https://github.com/aomu-korei/dsh-Patchouli_Bookmarks#readme",
+  "bugs": {
+    "url": "https://github.com/aomu-korei/dsh-Patchouli_Bookmarks/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "bookmarks",
+    "floating-ball",
+    "reading-position"
+  ],
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  }
+}

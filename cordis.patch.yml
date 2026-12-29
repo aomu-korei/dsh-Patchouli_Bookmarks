@@ -1,0 +1,4 @@
+# Float-shelf: a small floating ball that stores selected text positions.
+- insert:
+    - id: dsh-float-shelf
+      name: 'dsh-float-shelf'
