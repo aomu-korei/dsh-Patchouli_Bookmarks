@@ -1,7 +1,7 @@
 {
   "name": "dsh-float-shelf",
-  "version": "0.1.0",
-  "description": "帕秋莉书签（悬浮收纳球）：选中对话文字收纳位置，点击悬浮球按对话分组浏览收藏，一键跳回原文并高亮。",
+  "version": "0.2.0",
+  "description": "帕秋莉书签：悬浮魔法书收纳球，选中对话文字收纳位置，按会话分页浏览、滚轮翻页，支持置顶排序与最近删除恢复。",
   "license": "MIT",
   "author": "aomu-korei",
   "repository": {
@@ -18,6 +18,8 @@
     "dsh",
     "bookmarks",
     "floating-ball",
+    "magic-book",
+    "pin",
     "reading-position"
   ],
   "type": "module",
@@ -35,6 +37,9 @@
     "cordis.patch.yml",
     "locale/*.json",
     "icon.svg",
+    "assets/ball-book.png",
+    "assets/book-pages.webp",
+    "assets/book-pages-trash.webp",
     "README.md",
     "LICENSE",
     "CHANGELOG.md"
